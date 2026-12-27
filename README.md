@@ -36,6 +36,6 @@ I’m Indrajith Chirakkal, a creative developer based in Kerala, India. My work 
 - Integrating AI into content workflows, from video processing to publishing.
 - Exploring dependable backend services and useful automation.
 
-**നമസ്കാരം** · Thanks for stopping by.
+Thanks for stopping by.
 
 ![Animated sunset waves](./wave.svg)
